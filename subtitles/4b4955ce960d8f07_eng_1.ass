@@ -1,0 +1,463 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.02,0:00:12.69,Default,,0,0,0,,{\an8}[heist music playing]
+Dialogue: 0,0:00:17.23,0:00:18.77,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:00:18.86,0:00:20.36,Default,,0,0,0,,[engine idling]
+Dialogue: 0,0:00:23.15,0:00:24.57,Default,,0,0,0,,[heist music playing]
+Dialogue: 0,0:00:27.20,0:00:28.91,Default,,0,0,0,,- [hollow knocking]\N- [gasps]
+Dialogue: 0,0:00:28.99,0:00:31.62,Default,,0,0,0,,My bad! I thought I deactivated\Nall the security measures.
+Dialogue: 0,0:00:31.70,0:00:33.58,Default,,0,0,0,,This is one well-guarded dentist office.
+Dialogue: 0,0:00:33.66,0:00:36.58,Default,,0,0,0,,[grunting] Not a dentist office.
+Dialogue: 0,0:00:36.67,0:00:37.50,Default,,0,0,0,,Really?
+Dialogue: 0,0:00:38.42,0:00:40.34,Default,,0,0,0,,So I didn't need to pull that guy's tooth?
+Dialogue: 0,0:00:40.42,0:00:42.80,Default,,0,0,0,,Does no one listen\Nto my pre-heist game plans?
+Dialogue: 0,0:00:42.88,0:00:44.72,Default,,0,0,0,,- You do those?\N- No.
+Dialogue: 0,0:00:44.80,0:00:48.01,Default,,0,0,0,,This a high-tech pharmaceutical lab\Nthat just developed a cream
+Dialogue: 0,0:00:48.09,0:00:50.63,Default,,0,0,0,,that replicates the properties\Nof the fountain of youth.
+Dialogue: 0,0:00:50.72,0:00:53.60,Default,,0,0,0,,We're gonna steal it\Nand turn it into cold, hard cash.
+Dialogue: 0,0:00:53.68,0:00:54.85,Default,,0,0,0,,Ooh-hoo-hoo!
+Dialogue: 0,0:00:54.93,0:00:58.60,Default,,0,0,0,,We should keep some for ourselves,\Nbecause good skincare is priceless.
+Dialogue: 0,0:00:58.69,0:01:02.61,Default,,0,0,0,,And you've all made it no secret\Nthat my ingénue days are behind me.
+Dialogue: 0,0:01:02.69,0:01:04.03,Default,,0,0,0,,[lock turning]
+Dialogue: 0,0:01:06.74,0:01:10.24,Default,,0,0,0,,With all this security, there's got to be\Nmore primo loot to steal.
+Dialogue: 0,0:01:10.33,0:01:13.58,Default,,0,0,0,,I haven't really satisfied\Nmy steal-all-I-can-while-I-can itch yet.
+Dialogue: 0,0:01:13.66,0:01:14.75,Default,,0,0,0,,[Snake hisses]
+Dialogue: 0,0:01:16.12,0:01:18.37,Default,,0,0,0,,Snake, we got it.\NLet's get out while we're ahead.
+Dialogue: 0,0:01:18.46,0:01:20.00,Default,,0,0,0,,You worry too much, Wolfie.
+Dialogue: 0,0:01:20.09,0:01:22.63,Default,,0,0,0,,Let me just grab a few more things.\NIt will be f--
+Dialogue: 0,0:01:22.71,0:01:24.13,Default,,0,0,0,,Whoa! [grunts]
+Dialogue: 0,0:01:24.21,0:01:26.09,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:01:26.17,0:01:27.09,Default,,0,0,0,,Snake!
+Dialogue: 0,0:01:27.18,0:01:28.06,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:01:30.64,0:01:32.27,Default,,0,0,0,,[gas hissing]
+Dialogue: 0,0:01:32.85,0:01:36.60,Default,,0,0,0,,[gasps] Oh, no. He's… adorable!
+Dialogue: 0,0:01:38.06,0:01:40.40,Default,,0,0,0,,Me? Adorable?
+Dialogue: 0,0:01:40.48,0:01:43.48,Default,,0,0,0,,[yelling] No!
+Dialogue: 0,0:01:44.32,0:01:45.66,Default,,0,0,0,,[heist music playing]
+Dialogue: 0,0:01:56.91,0:01:58.41,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:01:59.17,0:02:00.17,Default,,0,0,0,,[hisses]
+Dialogue: 0,0:02:05.38,0:02:06.71,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:02:15.81,0:02:19.98,Default,,0,0,0,,Thanks for the longest car ride\Nof my life, Piranha. It was so, uh…
+Dialogue: 0,0:02:20.06,0:02:21.52,Default,,0,0,0,,{\an8}What's the opposite of fun?
+Dialogue: 0,0:02:22.11,0:02:26.28,Default,,0,0,0,,{\an8}I will not apologize for driving safely\Nwith such precious cargo on board.
+Dialogue: 0,0:02:26.36,0:02:29.66,Default,,0,0,0,,{\an8}[in baby talk] Who's a good little\Nbaby Snakey! Yes, you are!
+Dialogue: 0,0:02:29.74,0:02:30.70,Default,,0,0,0,,{\an8}[Snake hisses]
+Dialogue: 0,0:02:30.78,0:02:33.58,Default,,0,0,0,,{\an8}I hate this! We gotta figure out\Na way to change me back.
+Dialogue: 0,0:02:33.66,0:02:37.46,Default,,0,0,0,,{\an8}Look on the bright side, Snake.\NNow you can get away with way more crime.
+Dialogue: 0,0:02:37.54,0:02:39.96,Default,,0,0,0,,{\an8}No one suspects a baby\Nof being a master thief.
+Dialogue: 0,0:02:40.04,0:02:43.13,Default,,0,0,0,,{\an8}[laughs] Yeah. Where would they even\Nstash their loot? Their diaper?
+Dialogue: 0,0:02:43.21,0:02:46.84,Default,,0,0,0,,{\an8}- Should we all start wearing diapers?\N- Hang on. That gave me an idea.
+Dialogue: 0,0:02:46.92,0:02:50.22,Default,,0,0,0,,{\an8}Might be the first good idea\Nanyone in this group has ever had.
+Dialogue: 0,0:02:50.30,0:02:52.01,Default,,0,0,0,,Okay. Offensive.
+Dialogue: 0,0:02:52.09,0:02:55.76,Default,,0,0,0,,{\an8}We could take advantage of\Nme being an adorable little twerp
+Dialogue: 0,0:02:55.85,0:02:59.44,Default,,0,0,0,,{\an8}to pull off a BBBG.
+Dialogue: 0,0:02:59.52,0:03:03.15,Default,,0,0,0,,[gasps] An IRL BBBG?
+Dialogue: 0,0:03:03.23,0:03:06.94,Default,,0,0,0,,Ooh! I thought the BBBG was only a myth,\Nlike the benefits of vitamins.
+Dialogue: 0,0:03:07.03,0:03:09.12,Default,,0,0,0,,Are you spelling things\Nso I won't understand?
+Dialogue: 0,0:03:09.19,0:03:10.73,Default,,0,0,0,,Because that is not K-E-W-L!
+Dialogue: 0,0:03:10.82,0:03:13.45,Default,,0,0,0,,He's talking about\Nthe Baby Basket Baron Gambit.
+Dialogue: 0,0:03:13.53,0:03:16.03,Default,,0,0,0,,The Baby Basket Baron Gambit?
+Dialogue: 0,0:03:16.12,0:03:18.62,Default,,0,0,0,,The most infamous long con of all time.
+Dialogue: 0,0:03:18.70,0:03:22.45,Default,,0,0,0,,The BBBG makes an LLLG look like a PPOK.
+Dialogue: 0,0:03:22.54,0:03:24.54,Default,,0,0,0,,The BBBG is simple.
+Dialogue: 0,0:03:24.63,0:03:26.13,Default,,0,0,0,,You start by leaving a child
+Dialogue: 0,0:03:26.21,0:03:28.63,Default,,0,0,0,,on the doorstep of a wealthy,\Nchildless baron.
+Dialogue: 0,0:03:28.71,0:03:30.05,Default,,0,0,0,,You know, barons.
+Dialogue: 0,0:03:30.13,0:03:31.30,Default,,0,0,0,,Richie Rich tycoons
+Dialogue: 0,0:03:31.38,0:03:35.13,Default,,0,0,0,,who amass colossal wealth\Nto fill the hole in their hearts?
+Dialogue: 0,0:03:35.22,0:03:38.52,Default,,0,0,0,,The crooked kid\Nslowly embeds into the baron's life
+Dialogue: 0,0:03:38.60,0:03:42.23,Default,,0,0,0,,in order to find out where he keeps\Nhis most prized possessions.
+Dialogue: 0,0:03:42.31,0:03:43.35,Default,,0,0,0,,Blinded by love,
+Dialogue: 0,0:03:43.44,0:03:46.57,Default,,0,0,0,,the baron suspects nothing\Nas the kid steals said possessions,
+Dialogue: 0,0:03:46.65,0:03:48.94,Default,,0,0,0,,before disappearing\Nunder the cover of night.
+Dialogue: 0,0:03:49.03,0:03:51.37,Default,,0,0,0,,That sounds awesome.\NI want to do the BBBG!
+Dialogue: 0,0:03:51.44,0:03:54.32,Default,,0,0,0,,No way! We're not doing a BBBG!\NLet's move on!
+Dialogue: 0,0:03:54.41,0:03:56.04,Default,,0,0,0,,[clattering]
+Dialogue: 0,0:03:56.12,0:03:59.42,Default,,0,0,0,,Can we all pretend\NI said that in a non-shouty way?
+Dialogue: 0,0:03:59.49,0:04:01.62,Default,,0,0,0,,It feels like we're overlooking the fact
+Dialogue: 0,0:04:01.70,0:04:04.12,Default,,0,0,0,,that we just pulled off\Na successful heist.
+Dialogue: 0,0:04:04.21,0:04:08.13,Default,,0,0,0,,Plus, I made some calls and have contacts\Nwilling to fence the cream for us.
+Dialogue: 0,0:04:08.21,0:04:12.97,Default,,0,0,0,,Or they're on the fence about us.\N[chuckling] I didn't have great reception.
+Dialogue: 0,0:04:13.05,0:04:15.05,Default,,0,0,0,,Either way, we should be celebrating,
+Dialogue: 0,0:04:15.13,0:04:19.59,Default,,0,0,0,,and figuring out a way to turn Snake\Nback into his hideous, adult self.
+Dialogue: 0,0:04:19.68,0:04:21.01,Default,,0,0,0,,Don't worry about me, Wolfie.
+Dialogue: 0,0:04:21.10,0:04:24.94,Default,,0,0,0,,A few cups of coffee and a week's worth\Nof world news will age me up in no time.
+Dialogue: 0,0:04:25.02,0:04:28.27,Default,,0,0,0,,Right now, we should focus on the BBBG.
+Dialogue: 0,0:04:29.90,0:04:31.99,Default,,0,0,0,,You okay, Wolf? Your eye is twitching.
+Dialogue: 0,0:04:32.07,0:04:35.49,Default,,0,0,0,,And a minute ago, you shouted at the top\Nof your lungs in a passionate rage.
+Dialogue: 0,0:04:35.57,0:04:38.16,Default,,0,0,0,,Is something from your past\Ndriving your decision-making?
+Dialogue: 0,0:04:38.24,0:04:40.08,Default,,0,0,0,,- [scoffs] No.\N- Great. Okay, so--
+Dialogue: 0,0:04:40.16,0:04:42.45,Default,,0,0,0,,It all happened when I was just a pup.
+Dialogue: 0,0:04:43.16,0:04:45.33,Default,,0,0,0,,My mentor and I tried to pull a BBBG.
+Dialogue: 0,0:04:45.42,0:04:48.01,Default,,0,0,0,,Things were going well,\Nbut then I got in too deep.
+Dialogue: 0,0:04:48.08,0:04:49.37,Default,,0,0,0,,Once I was on the inside,
+Dialogue: 0,0:04:49.46,0:04:52.59,Default,,0,0,0,,there was so much to steal,\NI lost track of the actual target.
+Dialogue: 0,0:04:52.67,0:04:55.59,Default,,0,0,0,,I didn't know\Nwhere the BBBG ended and I began.
+Dialogue: 0,0:04:55.68,0:04:58.52,Default,,0,0,0,,- [light switch clicks]\N- Ahem! Dramatic monologues are my thing.
+Dialogue: 0,0:04:58.59,0:05:02.14,Default,,0,0,0,,Right. Anyway, my mentor had to\Nblow my cover and pull me out.
+Dialogue: 0,0:05:02.22,0:05:03.64,Default,,0,0,0,,The whole thing was a disaster.
+Dialogue: 0,0:05:03.73,0:05:07.61,Default,,0,0,0,,And I vowed\Nnever to try a con like that ever again.
+Dialogue: 0,0:05:07.69,0:05:10.48,Default,,0,0,0,,I hear you, Wolf.\NYou were a failure in the past.
+Dialogue: 0,0:05:10.57,0:05:14.41,Default,,0,0,0,,But The Bad Guys have done\Njust about every type of crime there is.
+Dialogue: 0,0:05:14.49,0:05:17.16,Default,,0,0,0,,Heists, burglaries,\Nlarceny, petty and grand.
+Dialogue: 0,0:05:17.24,0:05:18.83,Default,,0,0,0,,Fraud, putting mayo on everything,
+Dialogue: 0,0:05:18.91,0:05:21.29,Default,,0,0,0,,using speakerphones in public,\Npiracy, both kinds.
+Dialogue: 0,0:05:21.37,0:05:24.04,Default,,0,0,0,,Not respecting TGIF,\Nleaving the toilet seat up,
+Dialogue: 0,0:05:24.12,0:05:27.17,Default,,0,0,0,,wet willies, dry willies,\Nhumid Steves, grand theft auto.
+Dialogue: 0,0:05:27.25,0:05:31.76,Default,,0,0,0,,Buffet-sneezing, undertipping,\Nand crimes of fashion. Can't forget that.
+Dialogue: 0,0:05:31.84,0:05:34.72,Default,,0,0,0,,But we've never done a con.
+Dialogue: 0,0:05:34.80,0:05:38.68,Default,,0,0,0,,How can we call ourselves real criminals\Nif we haven't pulled a con?
+Dialogue: 0,0:05:38.76,0:05:42.06,Default,,0,0,0,,And besides, this time,\NI'll be the one on the inside,
+Dialogue: 0,0:05:42.14,0:05:43.56,Default,,0,0,0,,and you'll be…
+Dialogue: 0,0:05:43.64,0:05:45.27,Default,,0,0,0,,Your mentor.
+Dialogue: 0,0:05:45.35,0:05:48.85,Default,,0,0,0,,You'll have to follow {\i1}my{\i0} plan\Nand do what {\i1}I{\i0} say. I'm in!
+Dialogue: 0,0:05:48.94,0:05:50.48,Default,,0,0,0,,Uh… Fine.
+Dialogue: 0,0:05:50.56,0:05:53.23,Default,,0,0,0,,All we need now\Nis to find a childless baron.
+Dialogue: 0,0:05:53.32,0:05:54.15,Default,,0,0,0,,[Webs] Got one!
+Dialogue: 0,0:05:55.99,0:05:58.49,Default,,0,0,0,,What? I have a news alert\Nfor newly arrived barons,
+Dialogue: 0,0:05:58.57,0:06:01.74,Default,,0,0,0,,recently departed bishops,\Nand limited-edition sneaker drops.
+Dialogue: 0,0:06:01.82,0:06:03.86,Default,,0,0,0,,His name is Baron von Tuskington.
+Dialogue: 0,0:06:03.95,0:06:06.91,Default,,0,0,0,,Just moved to town, and is always\Nphotographed wearing this crown.
+Dialogue: 0,0:06:07.00,0:06:09.29,Default,,0,0,0,,I'm sure it's worth a pretty penny.
+Dialogue: 0,0:06:09.37,0:06:13.46,Default,,0,0,0,,There's crowns, and then there's {\i1}crowns.{\i0}
+Dialogue: 0,0:06:13.54,0:06:15.38,Default,,0,0,0,,Wowie!
+Dialogue: 0,0:06:16.17,0:06:17.59,Default,,0,0,0,,Well, we've got our target.
+Dialogue: 0,0:06:17.67,0:06:19.55,Default,,0,0,0,,[in unison] Looks like The Bad Guys are…
+Dialogue: 0,0:06:19.63,0:06:20.67,Default,,0,0,0,,Oh, yeah. No, no, no.
+Dialogue: 0,0:06:20.76,0:06:23.39,Default,,0,0,0,,Well, I was thinking I would say it,\Nsince it was my idea.
+Dialogue: 0,0:06:23.47,0:06:24.51,Default,,0,0,0,,Sure thing. Go ahead.
+Dialogue: 0,0:06:25.01,0:06:28.01,Default,,0,0,0,,- Looks like The Bad Guys are pulling--\N- …are pulling a con!
+Dialogue: 0,0:06:29.85,0:06:32.39,Default,,0,0,0,,- [brakes squeaking]\N- [engine stops]
+Dialogue: 0,0:06:32.48,0:06:34.61,Default,,0,0,0,,Okay, everyone remember the plan.
+Dialogue: 0,0:06:34.69,0:06:37.15,Default,,0,0,0,,Webs, you're going in\Nas Snake's stuffed animal.
+Dialogue: 0,0:06:37.24,0:06:39.03,Default,,0,0,0,,Once you're inside, set up your cameras
+Dialogue: 0,0:06:39.11,0:06:41.07,Default,,0,0,0,,so we find\Nwhere the baron keeps that crown.
+Dialogue: 0,0:06:41.16,0:06:41.99,Default,,0,0,0,,Copy.
+Dialogue: 0,0:06:42.07,0:06:43.28,Default,,0,0,0,,Snake, I know it's hard,
+Dialogue: 0,0:06:43.37,0:06:47.00,Default,,0,0,0,,but you're supposed to be a kid,\Nso you have to act like a little kid.
+Dialogue: 0,0:06:47.08,0:06:50.04,Default,,0,0,0,,Look how hideously adorable I am.\NHow could this not work?
+Dialogue: 0,0:06:50.12,0:06:52.54,Default,,0,0,0,,And remember,\Ndon't let yourself get in too deep.
+Dialogue: 0,0:06:52.63,0:06:56.63,Default,,0,0,0,,The target is the crown. The crown.\NSay it back to me. Crown.
+Dialogue: 0,0:06:56.71,0:06:59.34,Default,,0,0,0,,- Wolf, come on. I know what I'm doing.\N- All right.
+Dialogue: 0,0:06:59.42,0:07:01.63,Default,,0,0,0,,The BBBG is a go.
+Dialogue: 0,0:07:05.10,0:07:08.02,Default,,0,0,0,,[Baron] Debra! The door! It made a noise!
+Dialogue: 0,0:07:08.98,0:07:09.90,Default,,0,0,0,,Deb?
+Dialogue: 0,0:07:09.98,0:07:11.44,Default,,0,0,0,,[door unlocking]
+Dialogue: 0,0:07:15.52,0:07:18.36,Default,,0,0,0,,Oh! Did I do it right?\NI never opened a door before.
+Dialogue: 0,0:07:18.44,0:07:19.82,Default,,0,0,0,,[chuckles] It's fun!
+Dialogue: 0,0:07:19.90,0:07:23.61,Default,,0,0,0,,[laughing enthusiastically]
+Dialogue: 0,0:07:25.62,0:07:26.66,Default,,0,0,0,,[Baron gasps]
+Dialogue: 0,0:07:27.95,0:07:28.78,Default,,0,0,0,,Oh, dear!
+Dialogue: 0,0:07:28.87,0:07:31.21,Default,,0,0,0,,An abandoned orphan at my doorstep.
+Dialogue: 0,0:07:32.25,0:07:34.54,Default,,0,0,0,,I'm afraid you've come at a terrible time.
+Dialogue: 0,0:07:34.63,0:07:39.89,Default,,0,0,0,,My girl Friday, Debra, has left\Nto "explore other opportunities," and…
+Dialogue: 0,0:07:41.30,0:07:44.43,Default,,0,0,0,,you see,\Nshe usually handles this sort of thing.
+Dialogue: 0,0:07:44.51,0:07:47.81,Default,,0,0,0,,[chuckles awkwardly]\NI'm sure you understand.
+Dialogue: 0,0:07:47.89,0:07:49.43,Default,,0,0,0,,[endearing music playing]
+Dialogue: 0,0:07:56.44,0:07:59.28,Default,,0,0,0,,What? It's not like I can just a-adopt…
+Dialogue: 0,0:08:01.24,0:08:02.74,Default,,0,0,0,,[jaunty music playing]
+Dialogue: 0,0:08:24.18,0:08:29.44,Default,,0,0,0,,[sighs] Was it impulsive for me to adopt\Na random child left at my door? Perhaps.
+Dialogue: 0,0:08:29.51,0:08:33.26,Default,,0,0,0,,But they said the same thing about\Nme buying that soda factory
+Dialogue: 0,0:08:33.35,0:08:35.94,Default,,0,0,0,,just so I could force it\Nto stop making root beer.
+Dialogue: 0,0:08:36.02,0:08:38.36,Default,,0,0,0,,I mean, who likes root beer?
+Dialogue: 0,0:08:38.44,0:08:39.90,Default,,0,0,0,,Like, no one.
+Dialogue: 0,0:08:39.98,0:08:42.27,Default,,0,0,0,,Root beer is for suckers.
+Dialogue: 0,0:08:42.36,0:08:45.28,Default,,0,0,0,,[laughs] See! That's why you're my boy.
+Dialogue: 0,0:08:45.36,0:08:47.70,Default,,0,0,0,,Good night, my precious son.
+Dialogue: 0,0:08:47.78,0:08:48.78,Default,,0,0,0,,[Snake yawns]
+Dialogue: 0,0:08:49.28,0:08:50.82,Default,,0,0,0,,[endearing music playing]
+Dialogue: 0,0:08:58.46,0:09:01.17,Default,,0,0,0,,Told you this would be\Na piece of cake. [hisses]
+Dialogue: 0,0:09:01.25,0:09:04.04,Default,,0,0,0,,- Just don't lose focus. What's the target?\N- [Snake] {\i1}The crown.{\i0}
+Dialogue: 0,0:09:04.13,0:09:06.76,Default,,0,0,0,,Wolf, you gotta trust me. I got this.
+Dialogue: 0,0:09:06.84,0:09:09.18,Default,,0,0,0,,Time for phase two, finding that crown.
+Dialogue: 0,0:09:09.26,0:09:11.85,Default,,0,0,0,,[Webs] {\i1}Also phase two,{\i0}\N{\i1}stop treating Webs like a ragdoll!{\i0}
+Dialogue: 0,0:09:11.93,0:09:15.14,Default,,0,0,0,,Okay. I've tricked out this sippy cup\Nwith a periscopic camera.
+Dialogue: 0,0:09:15.23,0:09:17.98,Default,,0,0,0,,We just get the baron to put it\Nwherever he keeps his goods.
+Dialogue: 0,0:09:18.06,0:09:20.40,Default,,0,0,0,,Then we'll see\Nif the crown is in there too.
+Dialogue: 0,0:09:20.48,0:09:22.94,Default,,0,0,0,,No problem. [clears throat] Hey, buddy!
+Dialogue: 0,0:09:23.03,0:09:26.08,Default,,0,0,0,,Uh, baby it up a little. Try crying.
+Dialogue: 0,0:09:26.61,0:09:28.20,Default,,0,0,0,,Wah!
+Dialogue: 0,0:09:28.28,0:09:30.12,Default,,0,0,0,,I'm coming, sweet child!
+Dialogue: 0,0:09:30.74,0:09:32.08,Default,,0,0,0,,What's wrong, son?
+Dialogue: 0,0:09:32.16,0:09:34.41,Default,,0,0,0,,I had a bad dream.
+Dialogue: 0,0:09:34.50,0:09:38.80,Default,,0,0,0,,It was a dream, and in the dream,\Nsomebody stole my sippy cup.
+Dialogue: 0,0:09:38.87,0:09:41.67,Default,,0,0,0,,And I-I wonder,\Ndo you think you can lock it up
+Dialogue: 0,0:09:41.75,0:09:45.17,Default,,0,0,0,,wherever you keep\Nyour most precious objects? [hisses]
+Dialogue: 0,0:09:45.26,0:09:48.76,Default,,0,0,0,,Oh, surrounded\Nby all the wealth in the world,
+Dialogue: 0,0:09:48.84,0:09:53.18,Default,,0,0,0,,and yet my little tike is worried\Nabout a simple plastic cup.
+Dialogue: 0,0:09:53.68,0:09:57.02,Default,,0,0,0,,The things that really matter\Nare the things we love the most.
+Dialogue: 0,0:09:57.10,0:10:00.48,Default,,0,0,0,,And that is you now, my boy.
+Dialogue: 0,0:10:00.56,0:10:01.77,Default,,0,0,0,,So, off I go.
+Dialogue: 0,0:10:03.94,0:10:04.94,Default,,0,0,0,,[Snake groans]
+Dialogue: 0,0:10:05.74,0:10:06.95,Default,,0,0,0,,[bell dings]
+Dialogue: 0,0:10:07.03,0:10:08.66,Default,,0,0,0,,[heist music playing]
+Dialogue: 0,0:10:10.91,0:10:11.91,Default,,0,0,0,,[bell dings]
+Dialogue: 0,0:10:16.58,0:10:17.41,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:10:21.29,0:10:24.88,Default,,0,0,0,,[groans] He likes the most hideous things.
+Dialogue: 0,0:10:28.13,0:10:29.42,Default,,0,0,0,,[dial clicking]
+Dialogue: 0,0:10:37.18,0:10:39.18,Default,,0,0,0,,[camera whirring]
+Dialogue: 0,0:10:40.73,0:10:41.90,Default,,0,0,0,,[Wolf] Target acquired.
+Dialogue: 0,0:10:41.98,0:10:44.82,Default,,0,0,0,,Time for phase three,\Ngetting the team inside.
+Dialogue: 0,0:10:44.90,0:10:49.20,Default,,0,0,0,,"And the upper class\Nlived happily ever after.
+Dialogue: 0,0:10:49.28,0:10:50.99,Default,,0,0,0,,The end."
+Dialogue: 0,0:10:51.07,0:10:52.40,Default,,0,0,0,,Ah, that was great, Pops.
+Dialogue: 0,0:10:52.49,0:10:56.33,Default,,0,0,0,,But you know what would make me feel like\Na big boy? If I could read it on my own.
+Dialogue: 0,0:10:56.41,0:10:58.16,Default,,0,0,0,,Maybe you could hire me a tutor?
+Dialogue: 0,0:10:58.95,0:11:01.24,Default,,0,0,0,,[doorbell chimes]
+Dialogue: 0,0:11:02.29,0:11:05.38,Default,,0,0,0,,Greetings, salutations, and remembrances.
+Dialogue: 0,0:11:05.46,0:11:09.59,Default,,0,0,0,,My vocabulary is very extensive\Nbecause I'm an expert reader.
+Dialogue: 0,0:11:10.09,0:11:11.09,Default,,0,0,0,,Come in.
+Dialogue: 0,0:11:11.68,0:11:15.23,Default,,0,0,0,,- [grunts] Ouch! Owie!\N- [Wolf] {\i1}Shark, just take the glasses off.{\i0}
+Dialogue: 0,0:11:15.30,0:11:18.68,Default,,0,0,0,,No can do.\NI built the entire character around them.
+Dialogue: 0,0:11:20.60,0:11:22.06,Default,,0,0,0,,And what does this say?
+Dialogue: 0,0:11:24.23,0:11:27.90,Default,,0,0,0,,Don't take this the wrong way, Papa,\Nbut you're a terrible cook.
+Dialogue: 0,0:11:27.98,0:11:30.53,Default,,0,0,0,,[in baby talk]\NThink we could hire somebody? Please?
+Dialogue: 0,0:11:33.32,0:11:34.28,Default,,0,0,0,,[doorbell chimes]
+Dialogue: 0,0:11:35.32,0:11:36.91,Default,,0,0,0,,Somebody order a chef?
+Dialogue: 0,0:11:36.99,0:11:39.45,Default,,0,0,0,,Phase three complete. I can't believe it.
+Dialogue: 0,0:11:39.54,0:11:42.33,Default,,0,0,0,,We're actually pulling off the BBBG.
+Dialogue: 0,0:11:42.42,0:11:44.80,Default,,0,0,0,,It's all because of me.\NI really am a great mentor.
+Dialogue: 0,0:11:44.88,0:11:45.88,Default,,0,0,0,,Oh! Ow!
+Dialogue: 0,0:11:47.25,0:11:48.38,Default,,0,0,0,,Time for phase four.
+Dialogue: 0,0:11:48.46,0:11:51.51,Default,,0,0,0,,Snake, you keep the baron occupied\Nwhile the team gets that crown.
+Dialogue: 0,0:11:53.88,0:11:57.01,Default,,0,0,0,,[in baby talk] Uh, Papa,\Ncould you tell me a story?
+Dialogue: 0,0:11:57.10,0:11:58.39,Default,,0,0,0,,Preferably a long one.
+Dialogue: 0,0:11:59.47,0:12:03.27,Default,,0,0,0,,[chuckles nervously]\NA very, uh, very long one.
+Dialogue: 0,0:12:03.35,0:12:07.60,Default,,0,0,0,,I'll tell you about\Nthe first time I fell in love.
+Dialogue: 0,0:12:07.69,0:12:11.11,Default,,0,0,0,,I was sitting in a diner when,\Nsuddenly, approaching me,
+Dialogue: 0,0:12:11.19,0:12:12.57,Default,,0,0,0,,I saw a lovely,
+Dialogue: 0,0:12:12.65,0:12:13.99,Default,,0,0,0,,round,
+Dialogue: 0,0:12:14.07,0:12:15.70,Default,,0,0,0,,smoking-hot…
+Dialogue: 0,0:12:16.41,0:12:17.49,Default,,0,0,0,,bowl of soup.
+Dialogue: 0,0:12:18.03,0:12:20.24,Default,,0,0,0,,Delivered by a waitress\Nnamed Esmerelda, I think.
+Dialogue: 0,0:12:20.33,0:12:23.54,Default,,0,0,0,,But this soup was incredible!
+Dialogue: 0,0:12:23.62,0:12:27.37,Default,,0,0,0,,It had pumpkin,\Nit had cardamom, it had soul.
+Dialogue: 0,0:12:27.46,0:12:29.80,Default,,0,0,0,,Uh, what do we do?\NThis is usually Snake's part.
+Dialogue: 0,0:12:29.88,0:12:30.76,Default,,0,0,0,,[Wolf] {\i1}Don't worry.{\i0}
+Dialogue: 0,0:12:30.84,0:12:35.47,Default,,0,0,0,,I have Snake's copy of {\i1}The Boxman's Code:{\i0}\N{\i1}Unlocking the Secrets of Unlocking.{\i0}
+Dialogue: 0,0:12:35.55,0:12:38.80,Default,,0,0,0,,- First, face the lock.\N- Well, duh! Who wouldn't know how to--
+Dialogue: 0,0:12:38.89,0:12:41.64,Default,,0,0,0,,This is impossible.\NWe're never gonna find the vault.
+Dialogue: 0,0:12:43.31,0:12:44.19,Default,,0,0,0,,Oh!
+Dialogue: 0,0:12:44.27,0:12:47.44,Default,,0,0,0,,And I didn't brush my teeth for a week,
+Dialogue: 0,0:12:47.52,0:12:52.78,Default,,0,0,0,,so the taste of that soup stayed with me\Nfor the rest of my vacation,
+Dialogue: 0,0:12:52.86,0:12:54.82,Default,,0,0,0,,which I'm still having.
+Dialogue: 0,0:12:54.90,0:12:57.90,Default,,0,0,0,,Oh, I haven't worked a day in my life.
+Dialogue: 0,0:12:57.99,0:13:01.08,Default,,0,0,0,,The power of generational wealth.
+Dialogue: 0,0:13:01.16,0:13:05.00,Default,,0,0,0,,You know, son, I've never loved\Nanything as much as that soup.
+Dialogue: 0,0:13:05.08,0:13:10.13,Default,,0,0,0,,- That is, until you showed up at my door.\N- Really?
+Dialogue: 0,0:13:10.21,0:13:14.96,Default,,0,0,0,,And I want to show that love\Nby bequeathing you my entire fortune.
+Dialogue: 0,0:13:15.47,0:13:18.22,Default,,0,0,0,,Does that happen to include any jewelry?
+Dialogue: 0,0:13:18.30,0:13:23.14,Default,,0,0,0,,Like, uh, oh, I don't know,\Na priceless crown, perhaps?
+Dialogue: 0,0:13:23.22,0:13:26.60,Default,,0,0,0,,Oh, good guess.\NBut the crown is practically lunch money.
+Dialogue: 0,0:13:26.69,0:13:31.53,Default,,0,0,0,,The real fortune is my trillions\Nof dollars in stocks and bonds.
+Dialogue: 0,0:13:31.61,0:13:33.65,Default,,0,0,0,,[Snake splutters]
+Dialogue: 0,0:13:33.73,0:13:38.61,Default,,0,0,0,,T-t-trillions? With a "T"'?\NAnd an "S" at the end? Trillions? [hisses]
+Dialogue: 0,0:13:38.70,0:13:42.08,Default,,0,0,0,,[chuckles] Those reading lessons\Nare really paying off.
+Dialogue: 0,0:13:42.16,0:13:43.20,Default,,0,0,0,,Yes, my dear son.
+Dialogue: 0,0:13:43.29,0:13:46.29,Default,,0,0,0,,And they will all be yours to inherit
+Dialogue: 0,0:13:46.37,0:13:49.25,Default,,0,0,0,,once you become an adult.
+Dialogue: 0,0:13:49.33,0:13:50.29,Default,,0,0,0,,[cash register dings]
+Dialogue: 0,0:13:50.88,0:13:54.26,Default,,0,0,0,,You know, Pops, all this talk about money\Nhas made me greedy.
+Dialogue: 0,0:13:54.34,0:13:55.76,Default,,0,0,0,,[chuckling] I-I mean, hungry.
+Dialogue: 0,0:13:55.84,0:13:57.76,Default,,0,0,0,,[in baby talk]\NI'm still learning my words.
+Dialogue: 0,0:13:57.84,0:14:00.39,Default,,0,0,0,,I'm gonna go grab a snack.\NNow, don't you go anywhere.
+Dialogue: 0,0:14:00.47,0:14:03.18,Default,,0,0,0,,Ooh, I want to hear more stories\Nabout your, uh…
+Dialogue: 0,0:14:03.26,0:14:05.72,Default,,0,0,0,,I mean, {\i1}our{\i0} money.
+Dialogue: 0,0:14:06.60,0:14:08.52,Default,,0,0,0,,- [bell dings]\N- [heist music playing]
+Dialogue: 0,0:14:09.02,0:14:10.94,Default,,0,0,0,,- [dial clicking]\N- [gasps]
+Dialogue: 0,0:14:12.31,0:14:16.31,Default,,0,0,0,,Put that back!\NI've got an even bigger score for us.
+Dialogue: 0,0:14:16.40,0:14:21.07,Default,,0,0,0,,My papa's trillion-dollar fortune!\N[chuckles]
+Dialogue: 0,0:14:21.16,0:14:23.50,Default,,0,0,0,,[Wolf] {\i1}Your papa?{\i0}\N{\i1}Snake, no. Don't do this again.{\i0}
+Dialogue: 0,0:14:23.58,0:14:25.33,Default,,0,0,0,,{\i1}Just stick to the plan.{\i0}
+Dialogue: 0,0:14:25.41,0:14:26.54,Default,,0,0,0,,No, Wolfie! Wolf!
+Dialogue: 0,0:14:26.62,0:14:28.91,Default,,0,0,0,,Just think,\Nif we play it cool for another,
+Dialogue: 0,0:14:29.00,0:14:32.67,Default,,0,0,0,,I don't know, a decade or two,\Nwe'll walk away with trillions.
+Dialogue: 0,0:14:32.75,0:14:34.34,Default,,0,0,0,,No, we can't stop now.
+Dialogue: 0,0:14:34.42,0:14:37.26,Default,,0,0,0,,You really think you can pretend\Nto be a baby for that long?
+Dialogue: 0,0:14:37.34,0:14:40.84,Default,,0,0,0,,- [in baby talk] I really do.\N- [Wolf] {\i1}Oh, no. It's happening.{\i0}
+Dialogue: 0,0:14:40.93,0:14:42.85,Default,,0,0,0,,{\i1}He's in too deep. Slap him out of it.{\i0}
+Dialogue: 0,0:14:42.93,0:14:44.31,Default,,0,0,0,,I can't slap a baby!
+Dialogue: 0,0:14:44.39,0:14:45.22,Default,,0,0,0,,I can!
+Dialogue: 0,0:14:45.31,0:14:47.73,Default,,0,0,0,,[endearing music playing]
+Dialogue: 0,0:14:47.81,0:14:49.10,Default,,0,0,0,,[Piranha grunts]
+Dialogue: 0,0:14:51.10,0:14:54.44,Default,,0,0,0,,- Too cute. Can't move.\N- [Wolf] {\i1}Look away! Look away!{\i0}
+Dialogue: 0,0:14:54.52,0:14:57.23,Default,,0,0,0,,[grunting] I am doing this\Nfor the good of the team.
+Dialogue: 0,0:14:59.65,0:15:04.70,Default,,0,0,0,,We're about to pull off the longest\Nlong con in history. [chuckles]
+Dialogue: 0,0:15:04.78,0:15:06.91,Default,,0,0,0,,Heistory! [groans] No, too late.
+Dialogue: 0,0:15:06.99,0:15:08.62,Default,,0,0,0,,[Wolf] {\i1}Snake! No!{\i0}
+Dialogue: 0,0:15:08.70,0:15:10.24,Default,,0,0,0,,[groans]
+Dialogue: 0,0:15:10.33,0:15:13.04,Default,,0,0,0,,This is exactly why\Nwe should have never tried the BBBG!
+Dialogue: 0,0:15:13.13,0:15:17.51,Default,,0,0,0,,[Webs] {\i1}Wolf, your friends need you,{\i0}\N{\i1}and you're the only one who can save them.{\i0}
+Dialogue: 0,0:15:17.59,0:15:19.76,Default,,0,0,0,,{\i1}You're the mentor now, Wolf.{\i0}
+Dialogue: 0,0:15:19.84,0:15:21.13,Default,,0,0,0,,{\i1}You can do this.{\i0}
+Dialogue: 0,0:15:21.22,0:15:24.97,Default,,0,0,0,,The voice of my former mentor encouraging\Nme from the grave after all these years?
+Dialogue: 0,0:15:25.05,0:15:27.34,Default,,0,0,0,,- Heist Heaven does exist?\N{\i1}- What? No!{\i0}
+Dialogue: 0,0:15:27.43,0:15:29.31,Default,,0,0,0,,It's Webs. Pull it together, man!
+Dialogue: 0,0:15:29.39,0:15:30.81,Default,,0,0,0,,[chuckling] Oh, right. Sorry.
+Dialogue: 0,0:15:32.31,0:15:33.35,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:15:33.94,0:15:34.90,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:15:35.40,0:15:36.86,Default,,0,0,0,,I know what I have to do.
+Dialogue: 0,0:15:37.40,0:15:39.19,Default,,0,0,0,,[impersonating airplane engine]
+Dialogue: 0,0:15:39.78,0:15:41.20,Default,,0,0,0,,Pops, we talked about this.
+Dialogue: 0,0:15:41.28,0:15:45.16,Default,,0,0,0,,I am way too old for the airplane.\NDo the choo-choo train instead.
+Dialogue: 0,0:15:45.24,0:15:47.91,Default,,0,0,0,,Whoo-whoo! Chugga-chugga, chugga-chugga.
+Dialogue: 0,0:15:48.74,0:15:50.70,Default,,0,0,0,,- Ah, that's good stuff.\N- [doorbell chimes]
+Dialogue: 0,0:15:50.79,0:15:51.96,Default,,0,0,0,,[door creaking]
+Dialogue: 0,0:15:52.04,0:15:53.38,Default,,0,0,0,,- Papa?\N- Uh, do I know you?
+Dialogue: 0,0:15:53.46,0:15:55.50,Default,,0,0,0,,[gasps] Hey, Pops?
+Dialogue: 0,0:15:55.58,0:15:57.46,Default,,0,0,0,,Uh, I-I'm ready for bed.
+Dialogue: 0,0:15:57.54,0:16:00.38,Default,,0,0,0,,Why don't you make this stranger go away,
+Dialogue: 0,0:16:00.46,0:16:02.25,Default,,0,0,0,,and take me to my room?
+Dialogue: 0,0:16:02.34,0:16:04.88,Default,,0,0,0,,[endearing music playing]
+Dialogue: 0,0:16:04.97,0:16:08.81,Default,,0,0,0,,Don't go! I-I'm your long-lost son.\NMy mother's name was Esmerelda.
+Dialogue: 0,0:16:08.89,0:16:11.27,Default,,0,0,0,,She always told stories\Nabout the handsome baron
+Dialogue: 0,0:16:11.35,0:16:12.89,Default,,0,0,0,,that would come into her diner.
+Dialogue: 0,0:16:12.98,0:16:14.86,Default,,0,0,0,,I've been looking for you for years.
+Dialogue: 0,0:16:15.94,0:16:17.57,Default,,0,0,0,,She told me to bring you this.
+Dialogue: 0,0:16:17.65,0:16:19.07,Default,,0,0,0,,[Baron sniffs]
+Dialogue: 0,0:16:19.15,0:16:20.94,Default,,0,0,0,,Oh, you do have her eyes.
+Dialogue: 0,0:16:21.03,0:16:23.32,Default,,0,0,0,,[sniffs] Pumpkin? Cardamom?
+Dialogue: 0,0:16:23.40,0:16:28.82,Default,,0,0,0,,I would recognize the delicious aroma\Nof that soup anywhere.
+Dialogue: 0,0:16:28.91,0:16:30.25,Default,,0,0,0,,Oh, it must be true!
+Dialogue: 0,0:16:30.33,0:16:32.79,Default,,0,0,0,,Come on in, {\i1}new{\i0} new son.
+Dialogue: 0,0:16:34.25,0:16:36.17,Default,,0,0,0,,[Snake groans, hisses]
+Dialogue: 0,0:16:36.96,0:16:41.21,Default,,0,0,0,,No way! The baron's real son showed up\Nright in the middle of {\i1}our{\i0} thing?
+Dialogue: 0,0:16:41.30,0:16:44.72,Default,,0,0,0,,- You know that's Wolf, right?\N- Wolf is the baron's real son?!
+Dialogue: 0,0:16:44.80,0:16:47.76,Default,,0,0,0,,Shh! I want to hear this.\NWolf is doing the unthinkable.
+Dialogue: 0,0:16:47.85,0:16:51.94,Default,,0,0,0,,He's trying to pull off an LLLG,\Nthe Long Lost Lovechild Gambit,
+Dialogue: 0,0:16:52.02,0:16:54.40,Default,,0,0,0,,while confronting\Nthe failures of his past.
+Dialogue: 0,0:16:57.27,0:16:59.81,Default,,0,0,0,,Oh, sorry, boys. I couldn't find the chef.
+Dialogue: 0,0:16:59.90,0:17:01.69,Default,,0,0,0,,Probably pulled a Debra. [chuckles]
+Dialogue: 0,0:17:01.78,0:17:05.58,Default,,0,0,0,,Fortunately, we have one heck\Nof a bowl of soup to share.
+Dialogue: 0,0:17:05.65,0:17:07.69,Default,,0,0,0,,You know, you look kind of familiar.
+Dialogue: 0,0:17:07.78,0:17:09.87,Default,,0,0,0,,Don't see how that's possible. [slurps]
+Dialogue: 0,0:17:09.95,0:17:13.95,Default,,0,0,0,,Ah, but maybe you just remind me of\Na character from a book I was reading.
+Dialogue: 0,0:17:14.04,0:17:16.67,Default,,0,0,0,,He had a very unhappy ending.
+Dialogue: 0,0:17:16.75,0:17:21.30,Default,,0,0,0,,Not to brag, but your brother is\Na pretty advanced reader.
+Dialogue: 0,0:17:21.38,0:17:24.88,Default,,0,0,0,,The joys of fatherhood,\Nteaching your child to read.
+Dialogue: 0,0:17:24.97,0:17:26.93,Default,,0,0,0,,By hiring a person to do that for you.
+Dialogue: 0,0:17:27.01,0:17:29.18,Default,,0,0,0,,He seems mature for his age.\NHow old are you?
+Dialogue: 0,0:17:29.26,0:17:30.39,Default,,0,0,0,,I don't know. Four?
+Dialogue: 0,0:17:31.47,0:17:34.22,Default,,0,0,0,,F-five-ish? No, three. Wait, no!
+Dialogue: 0,0:17:34.31,0:17:36.73,Default,,0,0,0,,[spluttering]\NLike, maybe, you know, one to six?
+Dialogue: 0,0:17:36.81,0:17:38.06,Default,,0,0,0,,That's an interesting age.
+Dialogue: 0,0:17:38.15,0:17:40.78,Default,,0,0,0,,I was born in a leap year,\Nso it's actually pretty normal.
+Dialogue: 0,0:17:41.27,0:17:42.69,Default,,0,0,0,,I remember being that age.
+Dialogue: 0,0:17:42.78,0:17:45.45,Default,,0,0,0,,Being young,\Nnever knowing when to stop playing
+Dialogue: 0,0:17:45.53,0:17:49.03,Default,,0,0,0,,and {\i1}focus{\i0} on\Nwhat I was {\i1}supposed{\i0} to be doing.
+Dialogue: 0,0:17:49.11,0:17:51.32,Default,,0,0,0,,No idea what you're talking about.
+Dialogue: 0,0:17:51.41,0:17:54.12,Default,,0,0,0,,[in gruff voice]\NAnd I'd watch what I say if I were you.
+Dialogue: 0,0:17:56.12,0:17:58.04,Default,,0,0,0,,[hisses]
+Dialogue: 0,0:17:58.12,0:18:00.33,Default,,0,0,0,,[snarls]
+Dialogue: 0,0:18:00.42,0:18:01.51,Default,,0,0,0,,[Snake hisses]
+Dialogue: 0,0:18:01.59,0:18:03.76,Default,,0,0,0,,Sibling rivalries are to be expected,
+Dialogue: 0,0:18:03.84,0:18:07.30,Default,,0,0,0,,but just know\Nthat I love you both the same.
+Dialogue: 0,0:18:07.84,0:18:09.30,Default,,0,0,0,,[crickets chirping]
+Dialogue: 0,0:18:09.38,0:18:14.30,Default,,0,0,0,,Boy, all this reuniting with family\Nhas tired me out.
+Dialogue: 0,0:18:14.39,0:18:17.56,Default,,0,0,0,,I guess I'll see you\Nin the morning, baby bro.
+Dialogue: 0,0:18:17.64,0:18:21.77,Default,,0,0,0,,Actually, I was thinking my big bro and I\Ncould have a sleepover.
+Dialogue: 0,0:18:21.86,0:18:23.95,Default,,0,0,0,,Really get to bond.
+Dialogue: 0,0:18:24.02,0:18:26.44,Default,,0,0,0,,[gasps] That is a beautiful idea.
+Dialogue: 0,0:18:28.11,0:18:29.44,Default,,0,0,0,,Mwah! Mwah!
+Dialogue: 0,0:18:31.82,0:18:33.57,Default,,0,0,0,,[heist music playing]
+Dialogue: 0,0:18:34.58,0:18:37.00,Default,,0,0,0,,- [bell dings]\N- Where do you think {\i1}you're{\i0} going?
+Dialogue: 0,0:18:37.08,0:18:38.37,Default,,0,0,0,,To rescue our team.
+Dialogue: 0,0:18:38.46,0:18:40.00,Default,,0,0,0,,- [bell dings]\N- [panting]
+Dialogue: 0,0:18:43.25,0:18:45.50,Default,,0,0,0,,You never know when to stop.\NYou get in too deep.
+Dialogue: 0,0:18:45.59,0:18:47.55,Default,,0,0,0,,I know exactly what I'm doing.
+Dialogue: 0,0:18:47.63,0:18:51.18,Default,,0,0,0,,- Stealing trillions of dollars.\N- [Wolf] What are you talking about?
+Dialogue: 0,0:18:51.26,0:18:52.30,Default,,0,0,0,,It will never work.
+Dialogue: 0,0:18:52.39,0:18:54.68,Default,,0,0,0,,You can't pretend to be his son\Nfor 20 years.
+Dialogue: 0,0:18:54.76,0:18:58.97,Default,,0,0,0,,You're just afraid of blowing it again,\Nlike you did with your mentor.
+Dialogue: 0,0:18:59.06,0:19:00.94,Default,,0,0,0,,[Wolf grunts]
+Dialogue: 0,0:19:01.02,0:19:02.36,Default,,0,0,0,,I'm the mentor now.
+Dialogue: 0,0:19:02.44,0:19:06.11,Default,,0,0,0,,I'm making sure The Bad Guys get out\Nwith the crown, as planned.
+Dialogue: 0,0:19:06.19,0:19:07.86,Default,,0,0,0,,Want to wiggle with me, little baby?
+Dialogue: 0,0:19:07.94,0:19:10.28,Default,,0,0,0,,- Think you can stop--\N- [Baron] What's going on here?
+Dialogue: 0,0:19:11.66,0:19:14.50,Default,,0,0,0,,Papa, help! He's not really your son.
+Dialogue: 0,0:19:14.58,0:19:16.21,Default,,0,0,0,,He was trying to rob us,
+Dialogue: 0,0:19:16.29,0:19:18.17,Default,,0,0,0,,but I stopped him.
+Dialogue: 0,0:19:18.25,0:19:20.04,Default,,0,0,0,,[gasps, chuckles awkwardly]
+Dialogue: 0,0:19:20.12,0:19:21.04,Default,,0,0,0,,Oh…
+Dialogue: 0,0:19:21.12,0:19:23.75,Default,,0,0,0,,[Baron grunting]
+Dialogue: 0,0:19:23.83,0:19:27.83,Default,,0,0,0,,That's right. Like all richies,\NI'm trained in Elizabethan swordplay.
+Dialogue: 0,0:19:27.92,0:19:29.34,Default,,0,0,0,,I must defend my home,
+Dialogue: 0,0:19:29.42,0:19:31.59,Default,,0,0,0,,and protect my son from…
+Dialogue: 0,0:19:32.59,0:19:33.59,Default,,0,0,0,,Uh-oh.
+Dialogue: 0,0:19:39.31,0:19:40.69,Default,,0,0,0,,[Snake hisses]
+Dialogue: 0,0:19:42.48,0:19:44.86,Default,,0,0,0,,The effects\Nof the de-aging chamber wore off.
+Dialogue: 0,0:19:44.94,0:19:46.69,Default,,0,0,0,,W-what's going on?
+Dialogue: 0,0:19:46.77,0:19:51.23,Default,,0,0,0,,Uh… Snakes just, uh,\Nage differently, you know?
+Dialogue: 0,0:19:51.32,0:19:53.78,Default,,0,0,0,,Puberty hits us hard, Papa.\NWhat can I say? Hey.
+Dialogue: 0,0:19:53.86,0:19:55.61,Default,,0,0,0,,The good news, now that I'm an adult,
+Dialogue: 0,0:19:55.70,0:19:58.45,Default,,0,0,0,,you can just go ahead\Nand give me those trillions of dollars.
+Dialogue: 0,0:19:58.54,0:20:00.58,Default,,0,0,0,,Oh, you've got to be kidding me!
+Dialogue: 0,0:20:00.66,0:20:03.41,Default,,0,0,0,,I fell for a BBBG?
+Dialogue: 0,0:20:05.08,0:20:06.92,Default,,0,0,0,,And an LLLG?
+Dialogue: 0,0:20:07.00,0:20:09.29,Default,,0,0,0,,You were after my crown, weren't you?
+Dialogue: 0,0:20:12.13,0:20:13.42,Default,,0,0,0,,[sighs] Thank goodness.
+Dialogue: 0,0:20:13.51,0:20:15.64,Default,,0,0,0,,It's just the chef and the tutor.
+Dialogue: 0,0:20:15.72,0:20:16.93,Default,,0,0,0,,And… Oh, wait.
+Dialogue: 0,0:20:17.01,0:20:18.76,Default,,0,0,0,,- You're all part of it?!\N- [gasps]
+Dialogue: 0,0:20:18.85,0:20:21.27,Default,,0,0,0,,You won't get away with this!
+Dialogue: 0,0:20:21.35,0:20:23.10,Default,,0,0,0,,- [shrieks] Run!\N- [gasps]
+Dialogue: 0,0:20:23.19,0:20:25.48,Default,,0,0,0,,- [Piranha panting]\N- [Baron grunting]
+Dialogue: 0,0:20:25.56,0:20:26.81,Default,,0,0,0,,Come back here!
+Dialogue: 0,0:20:28.52,0:20:30.94,Default,,0,0,0,,- [Bad Guys whimpering]\N- [Baron grunting]
+Dialogue: 0,0:20:31.03,0:20:32.16,Default,,0,0,0,,[Piranha gasps]
+Dialogue: 0,0:20:33.61,0:20:34.61,Default,,0,0,0,,[bell dings]
+Dialogue: 0,0:20:35.70,0:20:37.29,Default,,0,0,0,,[Baron grunting]
+Dialogue: 0,0:20:38.70,0:20:40.37,Default,,0,0,0,,[bell dinging]
+Dialogue: 0,0:20:41.29,0:20:44.29,Default,,0,0,0,,[jaunty muzak playing]
+Dialogue: 0,0:20:44.96,0:20:46.80,Default,,0,0,0,,- [bell dings]\N- [panting]
+Dialogue: 0,0:20:46.88,0:20:48.09,Default,,0,0,0,,[yells]
+Dialogue: 0,0:20:48.17,0:20:49.59,Default,,0,0,0,,[Bad Guys whimpering]
+Dialogue: 0,0:20:57.09,0:20:58.30,Default,,0,0,0,,[whimpers]
+Dialogue: 0,0:20:59.05,0:21:00.89,Default,,0,0,0,,[Baron growling]
+Dialogue: 0,0:21:03.48,0:21:05.27,Default,,0,0,0,,Whoa! Hey, whoa!
+Dialogue: 0,0:21:05.81,0:21:07.27,Default,,0,0,0,,Papa?
+Dialogue: 0,0:21:07.35,0:21:09.35,Default,,0,0,0,,[endearing music playing]
+Dialogue: 0,0:21:10.86,0:21:12.74,Default,,0,0,0,,- Hmm? [sighs]\N- [sword clattering]
+Dialogue: 0,0:21:16.66,0:21:18.25,Default,,0,0,0,,Oh, I may be a fool,
+Dialogue: 0,0:21:18.32,0:21:20.70,Default,,0,0,0,,but I know my precious baby\Nis in there somewhere.
+Dialogue: 0,0:21:20.78,0:21:22.57,Default,,0,0,0,,And I can't hurt him.
+Dialogue: 0,0:21:22.66,0:21:23.83,Default,,0,0,0,,Just go.
+Dialogue: 0,0:21:25.91,0:21:26.91,Default,,0,0,0,,Wait!
+Dialogue: 0,0:21:27.50,0:21:29.75,Default,,0,0,0,,Can I ask you one last question?
+Dialogue: 0,0:21:30.54,0:21:31.92,Default,,0,0,0,,Was I a good papa?
+Dialogue: 0,0:21:34.38,0:21:35.21,Default,,0,0,0,,No.
+Dialogue: 0,0:21:35.76,0:21:37.26,Default,,0,0,0,,You were a {\i1}great{\i0} papa.
+Dialogue: 0,0:21:37.76,0:21:38.59,Default,,0,0,0,,And I promise,
+Dialogue: 0,0:21:38.68,0:21:41.77,Default,,0,0,0,,there's a snotty little rugrat\Nsomewhere out there who'll love you,
+Dialogue: 0,0:21:41.85,0:21:44.02,Default,,0,0,0,,and won't lie to your face\Nand rob you blind.
+Dialogue: 0,0:21:47.48,0:21:49.23,Default,,0,0,0,,{\an8}[Channel 6 Action News music playing]
+Dialogue: 0,0:21:49.31,0:21:53.44,Default,,0,0,0,,{\an8}{\i1}Baron von Tuskington{\i0}\N{\i1}has adopted every orphan in the city.{\i0}
+Dialogue: 0,0:21:53.53,0:21:56.41,Default,,0,0,0,,{\an8}{\i1}When asked for comment,{\i0}\N{\i1}the baron said he'd never been happier,{\i0}
+Dialogue: 0,0:21:56.49,0:21:58.03,Default,,0,0,0,,{\an8}{\i1}or more exhausted.{\i0}
+Dialogue: 0,0:21:58.11,0:22:01.20,Default,,0,0,0,,Well, I guess\Nit's a happy ending all around.
+Dialogue: 0,0:22:01.28,0:22:02.16,Default,,0,0,0,,What?
+Dialogue: 0,0:22:02.24,0:22:05.41,Default,,0,0,0,,The Bad Guys pulled off two cons\N{\i1}and{\i0} got the crown.
+Dialogue: 0,0:22:05.50,0:22:08.13,Default,,0,0,0,,We only got the crown\Nbecause I stepped in.
+Dialogue: 0,0:22:08.21,0:22:10.71,Default,,0,0,0,,You would have blown it.\NYou never know when to stop.
+Dialogue: 0,0:22:10.79,0:22:13.84,Default,,0,0,0,,That's why I've got you, Wolfie.\NAlways there to pull me back.
+Dialogue: 0,0:22:13.92,0:22:16.26,Default,,0,0,0,,We're a perfect pair, like oil and water.
+Dialogue: 0,0:22:16.34,0:22:17.84,Default,,0,0,0,,Let's never change. [hisses]
+Dialogue: 0,0:22:17.92,0:22:20.97,Default,,0,0,0,,We did pull off our first con as a team.
+Dialogue: 0,0:22:21.05,0:22:22.89,Default,,0,0,0,,Plus, I know the perfect buyer
+Dialogue: 0,0:22:22.97,0:22:26.47,Default,,0,0,0,,to take all that stolen cream\Noff our hands. [hisses]
+Dialogue: 0,0:22:26.56,0:22:28.23,Default,,0,0,0,,[doorbell chimes]
+Dialogue: 0,0:22:29.02,0:22:33.52,Default,,0,0,0,,Good afternoon, sir,\Nwho we've never met before.
+Dialogue: 0,0:22:33.61,0:22:35.49,Default,,0,0,0,,Could we interest you in a new cream,
+Dialogue: 0,0:22:35.57,0:22:38.45,Default,,0,0,0,,guaranteed to keep brand-new fathers\Nenergetic and spry?
